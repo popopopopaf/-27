@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">pr27</string>
+    <string name="todo">TODO</string>
+    <string name="пт">🚗</string>
+    <string name="кте">🚙</string>
+    <string name="ет">ИГРОК 1</string>
+    <string name="чаерт">ИГРОК 2</string>
+    <string name="ает">СТАРТ</string>
+    <string name="еят">ГОТОВЫ К ГОНКЕ!</string>
+</resources>

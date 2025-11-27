@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black"
+    android:padding="10dp">
+
+    <!-- Фон трассы -->
+    <ImageView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:contentDescription="@string/todo"
+        android:src="@color/dark_gray"
+        android:scaleType="fitXY" />
+
+    <!-- Финишная черта -->
+    <View
+        android:id="@+id/finishLine"
+        android:layout_width="5dp"
+        android:layout_height="200dp"
+        android:layout_alignParentEnd="true"
+        android:layout_centerVertical="true"
+        android:background="@color/white" />
+
+    <!-- Машина 1 (игрок 1) -->
+    <ImageView
+        android:id="@+id/car1"
+        android:layout_width="80dp"
+        android:layout_height="40dp"
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+        android:layout_marginStart="20dp"
+        android:background="@color/red"
+        android:importantForAccessibility="no"
+        android:text="@string/пт"
+        android:textSize="30sp" />
+
+    <!-- Машина 2 (игрок 2) -->
+    <ImageView
+        android:id="@+id/car2"
+        android:layout_width="80dp"
+        android:layout_height="40dp"
+        android:layout_alignParentStart="true"
+        android:layout_centerVertical="true"
+        android:layout_marginTop="100dp"
+        android:background="@color/blue"
+        android:importantForAccessibility="no"
+        android:text="@string/кте"
+        android:textSize="30sp" />
+
+    <!-- Кнопка для игрока 1 -->
+    <Button
+        android:id="@+id/btnPlayer1"
+        android:layout_width="120dp"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="-150dp"
+        android:background="@color/red"
+        android:text="@string/ет"
+        android:textSize="14sp"
+        tools:ignore="DuplicateClickableBoundsCheck" />
+
+    <!-- Кнопка для игрока 2 -->
+    <Button
+        android:id="@+id/btnPlayer2"
+        android:layout_width="120dp"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:layout_marginStart="150dp"
+        android:background="@color/blue"
+        android:text="@string/чаерт"
+        android:textColor="#B0BEC5"
+        android:textSize="14sp" />
+
+    <!-- Кнопка старт/пауза -->
+    <Button
+        android:id="@+id/btnStart"
+        android:layout_width="120dp"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true"
+        android:layout_centerHorizontal="true"
+        android:text="@string/ает"
+        android:textSize="16sp"
+        android:background="@color/green" />
+
+    <!-- Текст результата -->
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:text="@string/еят"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+</RelativeLayout>
